@@ -19,7 +19,7 @@ spec:
           app:
             image:
               repository: forgejo.ellis.link/continuwuation/continuwuity
-              tag: main-maxperf@sha256:49f09890f55882d62967011a69485dc86b90e912fb21e3e2915d7bceae07d798
+              tag: main-maxperf@sha256:39ed9e987c735fd79a60f5ab7d556e5705e8d3d013e90e25d5d2e48a81fb5a42
             env:
               CONDUWUIT_CONFIG: "/config/continuwuity.toml"
               CONDUWUIT_PORT: &port 8008
