@@ -16,7 +16,7 @@ spec:
           app:
             image:
               repository: registry.erwanleboucher.dev/eleboucher/apoci
-              tag: 0.0.56@sha256:dc69427322dd5931084c255097d70a1db857cfd4f3fe17a23e0d44921948b1d4
+              tag: 0.0.59@sha256:b217145bc9b982902d0750c4b7309a1c5873080e705f67f1e9a8aa5d5cf7950b
             env:
               APOCI_DB_DSN:
                 valueFrom:
