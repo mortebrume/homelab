@@ -19,7 +19,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/nzbhydra2
-              tag: 9.3.4@sha256:75019d02b65a29351bdfed35a7ff866bc7b070780dbc37d9254853bd01f4c161
+              tag: 9.4.0@sha256:6ac32f346185da6a9676e91d23842e8cfd8d38af8d7da11252d0c324eaf79a7b
             env:
               JAVA_TOOL_OPTIONS: -Xmx768M
               NZBHYDRA_DISABLE_WRAPPER_CHECK: "true"
