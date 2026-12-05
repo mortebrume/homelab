@@ -17,7 +17,7 @@ spec:
   duration: 720h # 1 month
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
     rotationPolicy: Always
   issuerRef:
     name: cluster-ca
