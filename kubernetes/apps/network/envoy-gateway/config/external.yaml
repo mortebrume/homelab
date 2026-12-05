@@ -5,6 +5,8 @@ kind: EnvoyProxy
 metadata:
   name: envoy-external
 spec:
+  backendTLS:
+    maxVersion: "1.3"
   logging:
     level:
       default: info
