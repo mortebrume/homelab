@@ -18,7 +18,7 @@ spec:
           plugins:
             image:
               repository: ghcr.io/shokoanime/server
-              tag: daily@sha256:8180682e168721038004b380b4fae5bf0dfdb47298e4aba3bb2aa93be9860db2
+              tag: daily@sha256:de4fde10507d13b024b697feeb456d9715dcadf9b0ff9f09fc45d080929875cc
             command:
               - "cp"
               - "-r"
@@ -32,7 +32,7 @@ spec:
           app:
             image:
               repository: ghcr.io/shokoanime/server
-              tag: daily@sha256:8180682e168721038004b380b4fae5bf0dfdb47298e4aba3bb2aa93be9860db2
+              tag: daily@sha256:de4fde10507d13b024b697feeb456d9715dcadf9b0ff9f09fc45d080929875cc
             command:
               - "/usr/src/app/build/Shoko.CLI" # Entrypoint needs root
             env:
