@@ -58,7 +58,7 @@ spec:
     extensions:
       - name: timescaledb
         image:
-          reference: registry.mortebrume.eu/timescaledb:2.32.2-pg18@sha256:8a3601311e47056e47a6ed2a7406925168eebab2ccb34944b3d2f4217ada80f1
+          reference: registry.mortebrume.eu/timescaledb:2.32.3-pg18@sha256:a879e44eb6f0c9d14990b60c35ae769f79b433aed2c4ac29c1dc0e888ba89173
 
   managed:
     roles:
