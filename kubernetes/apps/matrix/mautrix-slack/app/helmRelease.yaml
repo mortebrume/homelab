@@ -19,7 +19,7 @@ spec:
           app:
             image:
               repository: dock.mau.dev/mautrix/slack
-              tag: v26.11@sha256:167df19c4fdd62077f4acc475f0cd9111dfbb5ae4bcf961fffb3a4d0c9df219e
+              tag: v26.12@sha256:4fd2aa61b775204e3f10696ec15a7650a1285622ab7de93f46b68840f5f1ca9e
             command:
               - "/usr/bin/mautrix-slack"
             args:
