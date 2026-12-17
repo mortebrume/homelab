@@ -20,7 +20,7 @@ spec:
             image:
               repository: dock.mau.dev/mautrix/irc
               # No tagged version yet
-              tag: latest@sha256:415e9908b1302aae50c0f3f1f9ddd9eba99d1451bb0bd6eaaa4f0da2cd2300a2
+              tag: latest@sha256:4184036cb630869ea72cc71c790042d72d82d1f6acf9331b184b6fa1997f2a6f
             command:
               - "/usr/bin/mautrix-irc"
             args:
