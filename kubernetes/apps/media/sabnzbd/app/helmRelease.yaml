@@ -24,6 +24,7 @@ spec:
               SABNZBD__LOCAL_RANGES_ENTRIES: >-
                 10.20.0.0/16, fd00::/48, 100.64.0.0/10, fd7a:115c:a1e0::/48
               SABNZBD__PORT: &port 8080
+              SABNZBD__XFF_TRUSTED_HOSTS: 10.20.0.0/16, fd00::/48
               TZ: Europe/Paris
             probes:
               liveness: &probes
