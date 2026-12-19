@@ -12,9 +12,16 @@ spec:
   values:
     controllers:
       recyclarr:
-        strategy: Recreate
-        annotations:
-          reloader.stakater.com/auto: "true"
+        type: cronjob
+        cronjob:
+          schedule: 0 0 * * *
+          timeZone: Europe/Paris
+          backoffLimit: 0
+          concurrencyPolicy: Forbid
+          successfulJobsHistory: 1
+          failedJobsHistory: 1
+        pod:
+          restartPolicy: Never
         containers:
           app:
             image:
@@ -26,38 +33,7 @@ spec:
             envFrom:
               - secretRef:
                   name: recyclarr
-              - secretRef:
-                  name: recyclarr-api-key
-            probes:
-              startup:
-                enabled: true
-                custom: true
-                spec:
-                  httpGet:
-                    path: /livez
-                    port: &managementPort 7983
-                  periodSeconds: 10
-                  failureThreshold: 60
-              liveness:
-                enabled: true
-                custom: true
-                spec:
-                  httpGet:
-                    path: /livez
-                    port: *managementPort
-                  periodSeconds: 30
-                  timeoutSeconds: 1
-                  failureThreshold: 3
-              readiness:
-                enabled: true
-                custom: true
-                spec:
-                  httpGet:
-                    path: /readyz
-                    port: *managementPort
-                  periodSeconds: 10
-                  timeoutSeconds: 1
-                  failureThreshold: 3
+            args: [recyclarr, sync, --log]
             securityContext:
               allowPrivilegeEscalation: false
               readOnlyRootFilesystem: true
@@ -74,18 +50,6 @@ spec:
         runAsGroup: 1000
         fsGroup: 1000
         fsGroupChangePolicy: OnRootMismatch
-    service:
-      app:
-        ports:
-          http:
-            port: 7982
-          management:
-            port: *managementPort
-    serviceMonitor:
-      app:
-        endpoints:
-          - port: management
-            path: /metrics
     persistence:
       config:
         existingClaim: recyclarr
