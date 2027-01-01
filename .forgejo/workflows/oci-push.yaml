@@ -35,11 +35,6 @@ jobs:
             jq -r '.repository + "@" + .digest')
           echo "digest-url=$DIGEST_URL" >> "$FORGEJO_OUTPUT"
 
-      - name: Tag mutable ref
-        run: |
-          flux tag artifact ${OCI_REPO}:${{ forgejo.sha }} --tag main \
-            --creds=${OCI_USER}:${{ secrets.APOCI_SECRET_KEY }}
-
       - name: Sign OCI artifact
         env:
           COSIGN_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
@@ -50,6 +45,11 @@ jobs:
             --registry-username=${OCI_USER} \
             --registry-password=${{ secrets.APOCI_SECRET_KEY }} \
             ${{ steps.push.outputs.digest-url }}
+
+      - name: Tag mutable ref
+        run: |
+          flux tag artifact ${OCI_REPO}:${{ forgejo.sha }} --tag main \
+            --creds=${OCI_USER}:${{ secrets.APOCI_SECRET_KEY }}
 
   reconcile:
     runs-on: ubuntu-latest

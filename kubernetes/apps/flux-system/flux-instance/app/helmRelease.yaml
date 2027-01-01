@@ -29,10 +29,6 @@ spec:
         url: oci://registry.mortebrume.eu/homelab
         ref: main
         path: kubernetes/flux/cluster
-        verify:
-          provider: cosign
-          secretRef:
-            name: cosign-public-key
         interval: 1h
       kustomize:
         patches:
@@ -189,3 +185,13 @@ spec:
             target:
               kind: Deployment
               name: kustomize-controller
+          - patch: |-
+              - op: add
+                path: /spec/verify
+                value:
+                  provider: cosign
+                  secretRef:
+                    name: cosign-public-key
+            target:
+              kind: OCIRepository
+              name: flux-system
