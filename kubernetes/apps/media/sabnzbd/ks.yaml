@@ -25,7 +25,7 @@ spec:
       OIDC_SCOPES: '["openid", "profile"]'
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: media-sabnzbd
     namespace: flux-system
   targetNamespace: media

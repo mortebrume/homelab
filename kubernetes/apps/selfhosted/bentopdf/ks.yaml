@@ -9,7 +9,7 @@ spec:
   path: ./kubernetes/apps/selfhosted/bentopdf/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-bentopdf
     namespace: flux-system
   targetNamespace: selfhosted

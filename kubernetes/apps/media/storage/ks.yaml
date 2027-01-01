@@ -9,7 +9,7 @@ spec:
   path: ./kubernetes/apps/media/storage/conf
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: media-storage
     namespace: flux-system
   targetNamespace: media

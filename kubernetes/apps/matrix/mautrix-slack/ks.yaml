@@ -17,7 +17,7 @@ spec:
       APP: mautrix-slack
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: matrix-mautrix-slack
     namespace: flux-system
   targetNamespace: matrix

@@ -9,7 +9,7 @@ spec:
   path: ./kubernetes/apps/selfhosted/webhook/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-webhook
     namespace: flux-system
   targetNamespace: selfhosted

@@ -9,8 +9,8 @@ spec:
   path: ./kubernetes/apps/renovate/renovate-operator/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: renovate-renovate-operator
     namespace: flux-system
   targetNamespace: renovate
 ---
@@ -29,7 +29,7 @@ spec:
   path: ./kubernetes/apps/renovate/renovate-operator/jobs
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: renovate-renovate-operator
     namespace: flux-system
   targetNamespace: renovate

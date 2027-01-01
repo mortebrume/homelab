@@ -51,8 +51,8 @@ spec:
   prune: true
   retryInterval: 2m
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: components-oidc
     namespace: flux-system
   targetNamespace: kanidm
   timeout: 5m

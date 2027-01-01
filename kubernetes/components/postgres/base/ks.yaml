@@ -28,8 +28,8 @@ spec:
   prune: true
   retryInterval: 2m
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: components-postgres
     namespace: flux-system
   targetNamespace: *namespace
   timeout: 5m

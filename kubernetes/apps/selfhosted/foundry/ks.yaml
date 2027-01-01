@@ -20,7 +20,7 @@ spec:
       KOPIUR_CAPACITY: 20Gi
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-foundry
     namespace: flux-system
   targetNamespace: selfhosted

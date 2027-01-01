@@ -9,8 +9,8 @@ spec:
   path: ./kubernetes/apps/observability/grafana/operator
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: observability-grafana
     namespace: flux-system
   targetNamespace: observability
 ---
@@ -51,7 +51,7 @@ spec:
         }
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: observability-grafana
     namespace: flux-system
   targetNamespace: observability

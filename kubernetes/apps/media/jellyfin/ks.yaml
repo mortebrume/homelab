@@ -22,7 +22,7 @@ spec:
       KOPIUR_PVC: jellyfin-config
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: media-jellyfin
     namespace: flux-system
   targetNamespace: media

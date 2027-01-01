@@ -9,7 +9,7 @@ spec:
   path: ./kubernetes/apps/automation/mosquitto/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: automation-mosquitto
     namespace: flux-system
   targetNamespace: automation

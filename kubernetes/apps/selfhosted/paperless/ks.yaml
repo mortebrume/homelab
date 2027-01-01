@@ -28,7 +28,7 @@ spec:
       SUBDOMAIN: docs
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-paperless
     namespace: flux-system
   targetNamespace: selfhosted

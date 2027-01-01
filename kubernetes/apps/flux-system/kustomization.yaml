@@ -6,6 +6,7 @@ namespace: flux-system
 
 resources:
   - ./namespace.yaml
+  - ./artifact-generator/ks.yaml
   - ./flux-instance/ks.yaml
   - ./flux-operator/ks.yaml
   - ./konflate/ks.yaml

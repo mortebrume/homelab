@@ -11,7 +11,7 @@ spec:
   path: ./kubernetes/apps/matrix/livekit/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: matrix-livekit
     namespace: flux-system
   targetNamespace: matrix

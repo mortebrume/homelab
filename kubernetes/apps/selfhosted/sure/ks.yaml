@@ -19,7 +19,7 @@ spec:
       SUBDOMAIN: fin
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-sure
     namespace: flux-system
   targetNamespace: selfhosted

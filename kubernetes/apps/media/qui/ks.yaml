@@ -29,7 +29,7 @@ spec:
       SUBDOMAIN: torrent
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: media-qui
     namespace: flux-system
   targetNamespace: media

@@ -28,7 +28,7 @@ spec:
       SUBDOMAIN: home
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: automation-home-assistant
     namespace: flux-system
   targetNamespace: automation

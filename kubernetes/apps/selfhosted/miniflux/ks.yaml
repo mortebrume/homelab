@@ -20,7 +20,7 @@ spec:
       SUBDOMAIN: rss
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-miniflux
     namespace: flux-system
   targetNamespace: selfhosted

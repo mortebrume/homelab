@@ -20,7 +20,7 @@ spec:
       KOPIUR_PVC: shoko-config
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: media-shoko
     namespace: flux-system
   targetNamespace: media

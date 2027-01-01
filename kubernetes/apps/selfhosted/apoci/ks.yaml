@@ -17,7 +17,7 @@ spec:
       APP: apoci
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-apoci
     namespace: flux-system
   targetNamespace: selfhosted

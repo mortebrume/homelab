@@ -24,7 +24,7 @@ spec:
       NAMESPACE: selfhosted
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-karakeep
     namespace: flux-system
   targetNamespace: selfhosted

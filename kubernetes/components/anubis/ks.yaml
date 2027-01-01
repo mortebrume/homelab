@@ -19,8 +19,8 @@ spec:
   prune: true
   retryInterval: 2m
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: components-anubis
     namespace: flux-system
   targetNamespace: ${NAMESPACE:=${APP}}
   timeout: 5m

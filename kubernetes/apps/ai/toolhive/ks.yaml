@@ -9,8 +9,8 @@ spec:
   path: ./kubernetes/apps/ai/toolhive/crds
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: ai-toolhive
     namespace: flux-system
   targetNamespace: ai
 ---
@@ -27,8 +27,8 @@ spec:
   path: ./kubernetes/apps/ai/toolhive/operator
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: ai-toolhive
     namespace: flux-system
   targetNamespace: ai
 ---
@@ -54,7 +54,7 @@ spec:
       SUBDOMAIN: mcp
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: ai-toolhive
     namespace: flux-system
   targetNamespace: ai

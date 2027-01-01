@@ -50,7 +50,7 @@ spec:
       OIDC_SCOPES: '["openid", "profile"]'
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: observability-kguardian
     namespace: flux-system
   targetNamespace: observability

@@ -12,8 +12,8 @@ spec:
   path: ./kubernetes/apps/security/trust-manager/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: security-trust-manager
     namespace: flux-system
   targetNamespace: security
 ---
@@ -30,7 +30,7 @@ spec:
   path: ./kubernetes/apps/security/trust-manager/config
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: security-trust-manager
     namespace: flux-system
   targetNamespace: security

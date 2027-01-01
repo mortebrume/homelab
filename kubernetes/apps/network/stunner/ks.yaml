@@ -9,8 +9,8 @@ spec:
   path: ./kubernetes/apps/network/stunner/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: network-stunner
     namespace: flux-system
   targetNamespace: network
 ---
@@ -27,7 +27,7 @@ spec:
   path: ./kubernetes/apps/network/stunner/config
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: network-stunner
     namespace: flux-system
   targetNamespace: network

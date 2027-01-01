@@ -12,7 +12,7 @@ spec:
   path: ./kubernetes/apps/ai/mcp/github-mcp/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: ai-mcp-github-mcp
     namespace: flux-system
   targetNamespace: ai

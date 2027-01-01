@@ -9,7 +9,7 @@ spec:
   path: "./kubernetes/apps/network/external-dns/cloudflare"
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: network-external-dns
     namespace: flux-system
   targetNamespace: network

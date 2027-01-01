@@ -12,7 +12,7 @@ spec:
   path: ./kubernetes/apps/openebs-system/openebs/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: openebs-system-openebs
     namespace: flux-system
   targetNamespace: openebs-system

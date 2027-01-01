@@ -12,7 +12,7 @@ spec:
   path: ./kubernetes/apps/automation/ha-linky/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: automation-ha-linky
     namespace: flux-system
   targetNamespace: automation

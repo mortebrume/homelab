@@ -26,7 +26,7 @@ spec:
       OIDC_SHORT_USERNAME: "true"
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: media-autobrr
     namespace: flux-system
   targetNamespace: media

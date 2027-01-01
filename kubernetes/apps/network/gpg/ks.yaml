@@ -12,7 +12,7 @@ spec:
   path: ./kubernetes/apps/network/gpg/wkd
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: network-gpg
     namespace: flux-system
   targetNamespace: network

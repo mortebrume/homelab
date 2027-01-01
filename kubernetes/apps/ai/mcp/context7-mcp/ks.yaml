@@ -12,7 +12,7 @@ spec:
   path: ./kubernetes/apps/ai/mcp/context7-mcp/app
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: ai-mcp-context7-mcp
     namespace: flux-system
   targetNamespace: ai

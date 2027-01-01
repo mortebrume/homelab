@@ -27,8 +27,8 @@ spec:
       SUBDOMAIN: social
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-gotosocial
     namespace: flux-system
   targetNamespace: selfhosted
 ---
@@ -45,7 +45,7 @@ spec:
   path: ./kubernetes/apps/selfhosted/gotosocial/phanpy
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: selfhosted-gotosocial
     namespace: flux-system
   targetNamespace: selfhosted

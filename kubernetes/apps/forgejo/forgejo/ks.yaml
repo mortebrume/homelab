@@ -32,8 +32,8 @@ spec:
       SUBDOMAIN: code
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: forgejo-forgejo
     namespace: flux-system
   targetNamespace: forgejo
 ---
@@ -50,7 +50,7 @@ spec:
   path: ./kubernetes/apps/forgejo/forgejo/runner
   prune: true
   sourceRef:
-    kind: OCIRepository
-    name: flux-system
+    kind: ExternalArtifact
+    name: forgejo-forgejo
     namespace: flux-system
   targetNamespace: forgejo
