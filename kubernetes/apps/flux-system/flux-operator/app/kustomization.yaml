@@ -5,4 +5,3 @@ kind: Kustomization
 resources:
   - ./helmRelease.yaml
   - ./httpRoute.yaml
-  - ./ociRepository.yaml

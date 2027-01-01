@@ -5,9 +5,12 @@ kind: HelmRelease
 metadata:
   name: publish-k8s-schemas
 spec:
-  chartRef:
+  chart:
     kind: OCIRepository
-    name: publish-k8s-schemas
+    spec:
+      url: oci://ghcr.io/bjw-s-labs/helm/app-template
+      ref:
+        tag: 5.5.2
   interval: 1h
   values:
     controllers:

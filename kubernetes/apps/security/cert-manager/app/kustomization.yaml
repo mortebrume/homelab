@@ -7,7 +7,6 @@ resources:
   - ./grafanaDashboard.yaml
   - ./helmRelease.yaml
   - ./letsencrypt.yaml
-  - ./ociRepository.yaml
   - ./postgres.yaml
   - ./prometheusRule.yaml
   - ./selfsigned.yaml

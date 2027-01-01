@@ -5,9 +5,12 @@ kind: HelmRelease
 metadata:
   name: externaldns-cloudflare
 spec:
-  chartRef:
+  chart:
     kind: OCIRepository
-    name: externaldns-cloudflare
+    spec:
+      url: oci://registry.k8s.io/external-dns/charts/external-dns
+      ref:
+        tag: 1.24.0
   interval: 30m
   values:
     fullnameOverride: externaldns-cloudflare

@@ -6,7 +6,6 @@ resources:
   - ./externalSecret.yaml
   - ./grafanaDashboard.yaml
   - ./helmRelease.yaml
-  - ./ociRepository.yaml
   - ./httpRoute.yaml
   - ./podMonitor.yaml
   - ./prometheusRule.yaml

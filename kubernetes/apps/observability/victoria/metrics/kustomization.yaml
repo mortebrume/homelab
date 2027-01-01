@@ -8,7 +8,6 @@ resources:
   - ./grafanaDashboard.yaml
   - ./grafanaDatasource.yaml
   - ./helmRelease.yaml
-  - ./ociRepository.yaml
 configMapGenerator:
   - name: flux-metrics-configmap
     files:

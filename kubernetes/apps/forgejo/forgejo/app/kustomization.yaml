@@ -6,4 +6,3 @@ resources:
   - ./externalSecret.yaml
   - ./helmRelease.yaml
   - ./httpRoute.yaml
-  - ./ociRepository.yaml

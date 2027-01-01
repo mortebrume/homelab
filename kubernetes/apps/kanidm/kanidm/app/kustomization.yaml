@@ -7,7 +7,6 @@ resources:
   - ./certificate.yaml
   - ./externalSecret.yaml
   - ./helmRelease.yaml
-  - ./ociRepository.yaml
 configMapGenerator:
   - name: kanidm-config
     files:
