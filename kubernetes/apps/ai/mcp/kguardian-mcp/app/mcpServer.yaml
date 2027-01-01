@@ -5,7 +5,7 @@ kind: MCPServer
 metadata:
   name: kguardian
 spec:
-  image: ghcr.io/kguardian-dev/kguardian/llm-bridge:v1.13.2
+  image: ghcr.io/kguardian-dev/kguardian/llm-bridge:v1.14.1
   transport: streamable-http
   mcpPort: 8090
   proxyPort: 8080
