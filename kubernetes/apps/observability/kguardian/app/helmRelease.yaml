@@ -31,6 +31,8 @@ spec:
               EVALUATOR_URL: http://kguardian-evaluator.observability.svc.cluster.local:8082
               LEADER_ELECTION_ENABLED: "false"
               TELEMETRY_ENABLED: "false"
+              POD_TRAFFIC_RETENTION_DAYS: "0"
+              DEAD_POD_RETENTION_DAYS: "365"
               BROKER_MEMORY_LIMIT_MB:
                 valueFrom:
                   resourceFieldRef:
